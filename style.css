@@ -1,0 +1,12 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    min-height: 100vh; display: flex; justify-content: center; align-items: center; color: #fff;
+}
+.container { text-align: center; padding: 20px; background: rgba(255,255,255,0.05); border-radius: 20px; }
+h1 { background: linear-gradient(45deg, #00d4aa, #00a8e8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 20px; }
+.score-board { display: flex; justify-content: center; gap: 40px; margin-bottom: 20px; font-size: 18px; }
+#gameCanvas { border: 3px solid #00d4aa; border-radius: 10px; background: #0a0a0a; display: block; margin: 0 auto; }
+.controls { margin-top: 20px; }
+.controls p { margin-bottom: 15px; color: #aaa; }
+button { padding: 10px 25px; margin: 5px; border: none; border-radius: 8px; background: linear-gradient(45deg, #00d4aa, #00a8e8); color: #fff; cursor: pointer; }
